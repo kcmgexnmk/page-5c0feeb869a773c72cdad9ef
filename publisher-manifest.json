@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a1ded74f6af6fccf6c6542eb",
+  "owner": "kcmgexnmk",
+  "repo": "page-5c0feeb869a773c72cdad9ef",
+  "title": "Precision",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5c0feeb869a773c72cdad9ef",
+      "a": "Precision",
+      "b": "稳定全球clash加速器",
+      "entity": "Precision",
+      "brand": "Precision",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "263de925892c0e31215fe472d1e428075578a434baa65134b7887fe22a648911",
+      "content": {
+        "primary_entity": "Precision",
+        "keyword1": "Precision",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，围绕稳定连接与全球节点覆盖提供 Clash 订阅服务。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并带有 IPLC 专线游戏加速；团队版每月 1000GB、支持 20 台设备与高带宽 VIP 节点。订阅按设备数量与流量周期灵活选择，各客户端可导入订阅后使用。",
+          "AI_HERO_SUBTITLE": "Precision 稳定全球节点订阅",
+          "AI_HERO_INTRO": "Precision 提供面向 Clash 客户端的全球加速订阅，节点覆盖多个地区，适合日常浏览、流媒体与游戏场景。套餐按流量与在线设备数区分，用户可根据使用习惯选择基础、旗舰或团队版本。",
+          "AI_VISUAL_TITLE": "Precision 全球加速订阅",
+          "AI_HIGHLIGHT_1": "多地区节点覆盖",
+          "AI_HIGHLIGHT_2": "按设备数选择合适的套餐",
+          "AI_HIGHLIGHT_3": "支持 Clash 订阅导入",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURES_INTRO": "从流量、设备数量和订阅周期三个角度选择合适版本。",
+          "AI_FEATURE_TITLE_1": "流量档位清晰",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按需选择。",
+          "AI_FEATURE_TITLE_2": "设备数量灵活",
+          "AI_FEATURE_TEXT_2": "3 台、5 台或 20 台同时在线，覆盖个人到团队使用。",
+          "AI_FEATURE_TITLE_3": "订阅周期可选",
+          "AI_FEATURE_TEXT_3": "支持月付，也提供按年付优惠，长期使用更省心。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。旗舰版突出 IPLC 专线与优先工单，团队版含高带宽 VIP 节点。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "Clash 订阅可导入多种客户端，按设备系统选择匹配版本。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_GUIDE_INTRO": "确认套餐与设备兼容后，导入订阅即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据流量与在线设备数量，挑选基础、旗舰或团队版本。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "核对设备系统与客户端版本，确认订阅格式可被识别。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅链接，更新节点后即可连接。",
+          "AI_CLOSING_TITLE": "按需选择 Precision 套餐",
+          "AI_CLOSING_TEXT": "根据设备数与流量需求，挑选合适的订阅版本开始使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Precision 套餐之间主要差别是什么？",
+          "AI_FAQ_ANSWER_1": "主要看三处：月流量从 100GB 到 1000GB，并发设备从 3 台到 20 台，节点类型从普通线路到 IPLC 专线与 VIP 高带宽节点。",
+          "AI_FAQ_QUESTION_2": "年付能省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相当于十个月月付价格，比逐月订阅更划算。",
+          "AI_FAQ_QUESTION_3": "订阅链接可以换设备用吗？",
+          "AI_FAQ_ANSWER_3": "每档套餐有并发设备上限，超出后可能需要升级版本。更换设备时建议先在旧设备断开，再在新设备导入订阅。",
+          "AI_FAQ_QUESTION_4": "客户端应该选哪一个？",
+          "AI_FAQ_ANSWER_4": "根据手机、电脑或路由器等终端类型，选择对应系统的客户端，并参考其文档导入订阅链接。",
+          "AI_FAQ_QUESTION_5": "升级套餐需要重新配置吗？",
+          "AI_FAQ_ANSWER_5": "通常更新订阅链接或重新导入即可，账户套餐等级变更后节点权限也会相应调整，具体可查看客户端内的订阅更新选项。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "90o12h.cn",
+    "host": "90o12h.cn"
+  },
+  "file_hashes": {
+    "index.html": "0241861dd358a31d89dfe95128c89c70e372e07df003e5ceeb615bf0c95cde3e",
+    "sitemap.xml": "e5cddd15c98acf0321b2d91d0414e92e51fcc58ebbd881a49441a2570fe581ab",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ba9ff0e816ee92367bb9ee05a1d2ef0a72864e71c8342dca6d2b0af18c94cd34",
+    "robots.txt": "1d313cbcc07d50b2e947aeec464330b2a29517210b174e008b85a43505992bbb",
+    "bb2a91bf985c3c92feec8ed091521999.txt": "67b13a4fe0a4507455e43b65dfbf1245cfac0d6cf304dd05379a7a24fddb1218"
+  },
+  "revision": "73ed1de10b5b1dc7aa687f361fc4f51d085c61308f685a7c9ea263977668c055"
+}
